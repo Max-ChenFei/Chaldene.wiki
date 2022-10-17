@@ -10,7 +10,7 @@ The **unique** type for this node like `numpy.fft.fft`. Use `.` as a separator
 
 ## AppearanceStyle
 ### config
-* background color
+* background color / Fill color
 * stroke color
 * font color
 
