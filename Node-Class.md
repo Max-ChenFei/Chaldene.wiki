@@ -9,6 +9,12 @@ The **unique** type for this node like `numpy.fft.fft`. Use `.` as a separator
 * boundingbox
 
 ## AppearanceStyle
+### config
+* background color
+* stroke color
+* font color
+
+### Status
 * Normal
 * Hovered
 * Pressed/hold
