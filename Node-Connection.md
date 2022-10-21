@@ -8,4 +8,5 @@
 ConnectByType: first find the free slot by type, if not we will find the general type (wildcard), then connect to this type.
 connect to the first free input slot if not found a specific type and this output is general.
 
- 
+
+## Type Check and the number of connector
