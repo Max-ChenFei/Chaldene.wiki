@@ -5,6 +5,8 @@ Mouse button is clicked/released over an element.
 Mouse pointer comes over/out from an element.
 * Mouse move  
 Every mouse move over an element triggers that event.
+
+> Drawing with mouse events (https://developer.mozilla.org/en-US/docs/Web/API/Element/mousemove_event)
 * Mouse click  
 (mousedown->mouseup->mouseclick)
 * Mouse dblclick  
