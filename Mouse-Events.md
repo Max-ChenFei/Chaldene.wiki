@@ -1,8 +1,16 @@
-## Mouse Events and orders
+## Mouse Events and orders 
 * mousedown/mouseup  
 Mouse button is clicked/released over an element.
-* Mouseover/mouseout  
-Mouse pointer comes over/out from an element.
+* mouseenter/ mouseleave 
+ the `mouseenter` event only triggers when the mouse pointer enters the selected element.  
+ the `mouseover` event is triggered if a mouse pointer enters any child elements as well.  
+ The mouseleave event is fired at an [Element](https://developer.mozilla.org/en-US/docs/Web/API/Element) when the cursor of a pointing device (usually a mouse) is moved out of it.  
+ [examle](http://jsfiddle.net/ZCWvJ/7/)
+* mouseover/mouseout (bubble)
+The `mouseover` event is fired at an Element when a pointing device (such as a mouse or trackpad) is used to move the cursor onto the element or one of its child elements.
+
+mouseleave and [mouseout](https://developer.mozilla.org/en-US/docs/Web/API/Element/mouseout_event) are similar but differ in that mouseleave does not bubble and mouseout does. This means that mouseleave is fired when the pointer has exited the element and all of its descendants, whereas mouseout is fired when the pointer leaves the element or leaves one of the element's descendants (even if the pointer is still within the element).
+
 * Mouse move  
 Every mouse move over an element triggers that event.
 
