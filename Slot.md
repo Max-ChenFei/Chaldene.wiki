@@ -8,7 +8,7 @@
 * connect???
 * bounding box for detection???
 
-Type Check, the number of connectors
+##　slot_type_check, data_type_check
 many exec_out slots can be connected to one exec_in slot
 
 one exec_out slot can only be connected to one exec_in slot
