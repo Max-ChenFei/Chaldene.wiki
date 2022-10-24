@@ -2,8 +2,11 @@
 * type  
 The **unique** type for this node like `numpy.fft.fft`. Use `.` as a separator 
 * title
+* Inputs = {}
+* Outputs = {}
 
-## Geomertric Properties
+We use names to identify each in or out slot not index because when one slot is removed, we should update the index reference in the connector.
+## Geometric Properties
 * pos
 * size  
 The shape drawing is defined in visual templates. The first time the node add to the graph, the size will be computed and stored in size variables in the node.
