@@ -1,3 +1,4 @@
+Some options are built-in and some others are from visual templates.
 ## Canvas Context Menu
 ![image](https://user-images.githubusercontent.com/28513798/196937918-ed26a70b-6ffa-41f3-a029-36dfff2f0da6.png)
 
