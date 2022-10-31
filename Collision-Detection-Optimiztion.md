@@ -2,6 +2,13 @@ register the collidable objects into the collision system, here just also regist
 
 We can register the bounding box of the node and then some bouding box inside. Each bounding box represent one collidable elements like slots, like the border.
 
+
+## Methods
+* IsPointInRect
+* GetElementAtPos
+* addCollsionRect
+* UpdateCollsionRect
+* GetNodesinRect (used for marquee selection and comment)
 ## Update the bounding box when needed
 
 ## KD tree for fast collision detection
