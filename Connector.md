@@ -1,7 +1,7 @@
 ## AppearanceStyle
-### Config
-* Fill Color
-* Stroke
+### default, connecting, selected, connected
+* Fill Color, width
+* Stroke color, width
 ### Events
 * OnHover
 * onSelect
