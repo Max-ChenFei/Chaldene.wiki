@@ -2,12 +2,13 @@
 * Select/unselect
 * Delete
 * Duplicate
-* Copy
-* Paste
-* Move
+* Copy: copyToClipBoard
+* Cut: copyClipBoard and delete
+* Paste: pasteFromClipboard
+* Move:
 * Resize
 * Context Menu
-* Create
+* Create: new nodes, by drag or 
 * Connect
 * Scene pan
 * scene zoom
